@@ -32,7 +32,7 @@ jobs:
     runs-on: ${{ matrix.builder }}
     steps:
       - name: Checkout nim-bncurve
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: nim-bncurve
           submodules: false
